@@ -1,1 +1,33 @@
-Welcome to the simulation_containers wiki!
+
+# Quick Guides
+
+NOTE: it's more convenient for users to run model containers in [current Docker Desktop App](https://www.docker.com/products/docker-desktop/), although it's still great in command line mode.
+
+
+## I. Pull Images
+
+### I-a. _For model applications_
+```
+docker pull yuanfornl/elmpf_docker2025:latest
+```
+
+### I-b. _For model developers_
+
+(i.e. You know how to work inside an (ubuntu) Linux OS, and know how to work with ELM, PFLOTRAN, and/or ATS)
+
+#### I-b-1. ```ELM-alquimia-PFLOTRAN (bgc) base OS: scipy-notebook, gcc+openmpi, all support libs```
+
+```
+docker pull yuanfornl/elmpf_baseos:latest
+```
+
+#### I-b-2. ```Amanzi-ATS baseOS: scipy-notebook, gcc+openmpi, Watershed Workflow python packages, all support libs```
+
+```
+docker pull yuanfornl/elmats_baseos:ww-master
+```
+
+
+## II. Jupyter Notebook Startups in Docker Desktop App
+
+## III. Save Data and/or Local Image(s)

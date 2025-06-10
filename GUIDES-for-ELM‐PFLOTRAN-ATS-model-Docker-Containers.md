@@ -14,13 +14,13 @@ docker pull yuanfornl/elmpf_docker2025:latest
 
 (i.e. You know how to work inside an (ubuntu) Linux OS, and know how to work with ELM, PFLOTRAN, and/or ATS)
 
-#### ```ELM-alquimia-PFLOTRAN (bgc) base OS: scipy-notebook, gcc+openmpi, all support libs```
+#### I-b1. ```ELM-alquimia-PFLOTRAN (bgc) base OS: scipy-notebook, gcc+openmpi, all support libs```
 
 ```
 docker pull yuanfornl/elmpf_baseos:latest
 ```
 
-#### ```Amanzi-ATS baseOS: scipy-notebook, gcc+openmpi, Watershed Workflow python packages, all support libs```
+#### I-b2. ```Amanzi-ATS baseOS: scipy-notebook, gcc+openmpi, Watershed Workflow python packages, all support libs```
 
 ```
 docker pull yuanfornl/elmats_baseos:ww-master

@@ -104,7 +104,15 @@ git clone --depth 1 --recursive https://github.com/amanzi/amanzi.git
 
 
 THEN, call the `~/tools/build_Amanzi_tpls.sh` script to build ATS full packages. 
-NOTE: there are 4 inputs for this script: *ATS_BASE* (full-path directory), *TPLS version*, *AMANZI_TPL_DIR* (full path install directory of TPLS), and *ATS_DIR* (i.e. *AMANZI_DIR*, full path installation directory of Amanzi-ats). These names are totally user-preferred, i.e. what to install is upon just cloned codes.
+NOTE: 
+(1) there are 4 inputs for this script: 
+*ATS_BASE* (full-path directory), 
+*TPLS version*, 
+*AMANZI_TPL_DIR* (full path install directory of TPLS), and,
+*ATS_DIR* (i.e. *AMANZI_DIR*, full path installation directory of Amanzi-ats). 
+These names are totally user-preferred, i.e. what to install is upon just cloned codes.
+
+(2) YOU can easily modify `~/tools/build_Amanzi_tpls.sh` by clicking the file name in left panel to open and check/edit as needed.
  
 ```
 cd amanzi/
@@ -118,8 +126,34 @@ bash ~/tools/build_Amanzi_tpls.sh ~/ATS_ROOT 0.98.10 ~/ATS_ROOT/install/tpls/v0.
 
 ### IV-c. using TPLs built above, build ATS.
 
+Amanzi-TPLS are usually very stable, so most time there is NO need to rebuild it. The command is similar to that above, but using TPLS installed in `~/ATS_ROOT/install/tpls/v0.98.10`, and choose a different installation directory for ATS. 
+
+```
+cd amanzi/
+bash ~/tools/build_Amanzi-ats_notpls.sh ~/ATS_ROOT 0.98.10 ~/ATS_ROOT/install/tpls/v0.98.10 ~/ATS_ROOT/install/ats-YOURBRANCH-tpls0.98.10
+
+```
 
 
-## V.   Watershed Workflow inside a Container
+## V.   Watershed Workflow inside a running Container
 
-  
+The Watershed Workflow packages with this docker container is almost functional well. Currently the python3 is 3.10.13. Since it's in Jupyter notebook, it's ready to use.
+
+However, there are 2 issues not yet fully fixed: 
+(1) 'certificate', which sometimes work but sometimes not, causes unknown. IF NOT works, can TEMPORARILY turn it off by editing file `~/.watershed_workfowrc`, changing line `# ssl_cert : True` to ` ssl_cert : False`
+
+![ats_container06](https://github.com/user-attachments/assets/5ace20b6-5786-4b2b-8c2f-9511ebbc41aa)
+
+
+(2) data downloading from NASA Earth Data Information systems. It requires USER must have an account with password on that system. Again, you can put those info TEMPORAILY into file `~/.watershed_workflowrc` (but remember remove them after downloading). OR, following instructions on those data distribution centers to use so-called TOKEN. 
+
+Another approach is to download the data outside the running container, and then copy the data into the container, under default watershed_workflow data directory: `/home/jovyan/work/data/`. THE docker copy commands are:
+```
+docker container ls
+```
+It will show currently running docker containers. AND you need to copy the `CONTAINER ID`, which will be used below, for the running ATS container.
+
+```
+docker cp FULL_PATH_HOST_DATA CONTAINERID:/home/jovyan/work/data/
+```
+

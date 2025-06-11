@@ -31,16 +31,17 @@ HERE are how to:
 ![docker_app](https://github.com/user-attachments/assets/f74d6ced-1e88-4d0d-b1b7-b2d1bf140c8a)
 
 
-### STEP II-b. Click left-panel 'Docker Hub', Type image name in search box and then click Search button.
+### STEP II-b. Click left-panel 'Docker Hub', Type image name in search box and then click 'Search' button.
 
 ![docker_app02](https://github.com/user-attachments/assets/e91003ea-b670-4e24-8ed4-715f2021cf32)
 
 ![docker_app03](https://github.com/user-attachments/assets/b85ea078-53fa-4b3c-ae6d-0b320bfc75e6)
 
-### STEP II-c. In docker hub panel, pull upper-right drop-down box of 'Tags', choose one, and then click pull button.  
+### STEP II-c. In 'Docker Hub' window, pull upper-right drop-down box of 'Tag', choose one, and then click 'Pull' button.  
 
 ![docker_app04](https://github.com/user-attachments/assets/b0c3287e-c1ec-40f5-91ce-17c1531223c1)
 
+Then click left panel 'Image', the following window will be showing image downloading progress.
 ![docker_app05](https://github.com/user-attachments/assets/703186e7-af74-4dd2-ba49-8adbee06514e)
 
 

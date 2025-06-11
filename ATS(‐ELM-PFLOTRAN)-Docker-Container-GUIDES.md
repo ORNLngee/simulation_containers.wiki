@@ -22,7 +22,7 @@ docker pull yuanfornl/elmats_baseos:latest
 
 ## II.  Docker Desktop App - Pull Images
 
-***It's recommended to use [current Docker Desktop App](), which much convenient for either ARM64 or AMD64 systems.*** 
+***It's recommended to use [current Docker Desktop App](https://www.docker.com/products/docker-desktop/), which much convenient for either ARM64 or AMD64 systems.*** 
 
 HERE are how to:
 
@@ -48,6 +48,27 @@ Then click left panel 'Image', the following window will be showing image downlo
 
 ## III. Docker Desktop App - Initial A Container
 
+### III-a. After image downloaded, 'Image' window in the App will be like the following: (pay attention to the triangle Run button)
+
+![docker_app06](https://github.com/user-attachments/assets/c4ce2243-dfde-4163-896e-6939cae1869f)
+
+<br>
+Click 'Run' button:
+
+![docker_app07](https://github.com/user-attachments/assets/ef0bc901-3b06-4193-859f-26754e7dd927)
+
+
+### III-b. After clicking 'Run' button, a pop-up window will show like following.
+
+
+![docker_app08](https://github.com/user-attachments/assets/9963ca0b-ffbd-4654-93fc-a769f0d829bb)
+
+
+Configuring docker container settings like the following. 
+
+NOTE: (1) port appears MUST be 8888; (2)  
+
+![docker_app09](https://github.com/user-attachments/assets/4b50ac9d-fe6d-4340-8b09-1654adca1e41)
 
 ## IV.  Build Amanzi-ATS inside a Container
 

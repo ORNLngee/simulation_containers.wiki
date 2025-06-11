@@ -124,6 +124,28 @@ bash ~/tools/build_Amanzi_tpls.sh ~/ATS_ROOT 0.98.10 ~/ATS_ROOT/install/tpls/v0.
 
 <br>
 
+AFTER successfully installed, make sure to check/add PATH of TPLS and ATS to `~/.bashrc`, like following:
+```
+export PATH=/home/jovyan/ATS_ROOT/install/ats-master-tpls0.98.10/bin:$PATH
+export LD_LIBRARY_PATH=/home/jovyan/ATS_ROOT/install/ats-master-tpls0.98.10/lib:$LD_LIBRARY_PATH
+export PATH=/home/jovyan/ATS_ROOT/install/tpls/v0.98.10/bin:$PATH
+export LD_LIBRARY_PATH=/home/jovyan/ATS_ROOT/install/tpls/v0.98.10/lib:$LD_LIBRARY_PATH
+```
+
+And, then source that .bashrc
+```
+source ~/.bashrc
+```
+
+Finally, you may want to have run ATS regression test suites.
+```
+cd ~/work/amanzi/src/physics/ats/testings/ats-regression-tests/
+python regression_tests.py .
+```
+
+![ats_container07](https://github.com/user-attachments/assets/8b379cfe-b542-4387-9898-12abe0bb986e)
+
+
 ### IV-c. using TPLs built above, build ATS.
 
 Amanzi-TPLS are usually very stable, so most time there is NO need to rebuild it. The command is similar to that above, but using TPLS installed in `~/ATS_ROOT/install/tpls/v0.98.10`, and choose a different installation directory for ATS. 

@@ -53,22 +53,29 @@ Then click left panel 'Image', the following window will be showing image downlo
 ![docker_app06](https://github.com/user-attachments/assets/c4ce2243-dfde-4163-896e-6939cae1869f)
 
 <br>
-Click 'Run' button:
+Click 'Run' button, a pop-up window will show like following. DON'T click 'Run' yet, and pay attention to the 'Optional settings' drop-down box.
 
 ![docker_app07](https://github.com/user-attachments/assets/ef0bc901-3b06-4193-859f-26754e7dd927)
 
+<br>
+Clicking drop-down box, and Configuring docker container optional settings like the following. 
 
-### III-b. After clicking 'Run' button, a pop-up window will show like following.
-
+NOTE: (1) Ports for 'host port' appears MUST be 8888; 
+(2) 'Volumes' settings are better to be used for saving both data and image locally. 'Host Path' may be anything for convenience, but 'Container Path' MUST be '/home/jovyan' (which currently is the default by JupyterNotebook Lab.  
 
 ![docker_app08](https://github.com/user-attachments/assets/9963ca0b-ffbd-4654-93fc-a769f0d829bb)
 
 
-Configuring docker container settings like the following. 
+### III-b. After clicking 'Run' button, a Jupyter notebook lab window will be initiated like the following.
 
-NOTE: (1) port appears MUST be 8888; (2)  
 
 ![docker_app09](https://github.com/user-attachments/assets/4b50ac9d-fe6d-4340-8b09-1654adca1e41)
+
+
+Click the https link, which will pop-up open your internet browser. 
+NOTE: a common issue when first time to open browser for this IS that it may be blocked. 
+
+
 
 ## IV.  Build Amanzi-ATS inside a Container
 

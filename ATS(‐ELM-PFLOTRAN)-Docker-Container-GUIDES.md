@@ -75,9 +75,24 @@ NOTE: (1) Ports for 'host port' appears MUST be 8888;
 Click the https link, which will pop-up open your internet browser. 
 NOTE: a common issue when first time to open browser for this IS that it may be blocked. 
 
+![ats_container](https://github.com/user-attachments/assets/6c6c78e7-eafa-4224-b714-6817c4f4e8f1)
+
 
 
 ## IV.  Build Amanzi-ATS inside a Container
+
+This ATS docker container has a few built-in libs and tools. 
+For example, TWO (2) customerized bash scripts are provided to build Amanzi-TPLs and ATS, and ATS building using existing TPLs, such as:
+ 
+![ats_container02](https://github.com/user-attachments/assets/dad2279a-c345-48ba-8142-9e1892dac87e)
+
+### IV-a. Open 'Terminal' to enter Watershed-Workflow (master branch currently) (mamba-)managed conda env. 
+
+
+### IV-b. 'git' clone Amanzi-ats, and build full package of TPLs and ATS.
+
+
+### IV-c. using TPLs built above, build ATS.
 
 
 ## V.   Watershed Workflow inside a Container

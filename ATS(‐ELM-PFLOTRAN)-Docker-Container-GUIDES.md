@@ -22,6 +22,25 @@ docker pull yuanfornl/elmats_baseos:latest
 
 ## II.  Docker Desktop App - Pull Images
 
+***It's recommended to use [current Docker Desktop App](), which much convenient for either ARM64 or AMD64 systems.*** 
+
+HERE are how to:
+
+### STEP II-a. 
+
+![docker_app](https://github.com/user-attachments/assets/f74d6ced-1e88-4d0d-b1b7-b2d1bf140c8a)
+
+
+### STEP II-b. 
+
+![docker_app02](https://github.com/user-attachments/assets/e91003ea-b670-4e24-8ed4-715f2021cf32)
+
+
+### STEP II-c. 
+ 
+![docker_app03](https://github.com/user-attachments/assets/b85ea078-53fa-4b3c-ae6d-0b320bfc75e6)
+
+
 
 ## III. Docker Desktop App - Initial A Container
 

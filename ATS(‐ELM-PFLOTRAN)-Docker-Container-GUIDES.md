@@ -88,6 +88,8 @@ For example, TWO (2) customerized bash scripts are provided to build Amanzi-TPLs
 
 ### IV-a. Open 'Terminal' to enter Watershed-Workflow (master branch currently) (mamba-)managed conda env. 
 
+![ats_container03](https://github.com/user-attachments/assets/45b0e7e7-61ab-4df7-8295-7bf4e7227cfc)
+
 
 ### IV-b. 'git' clone Amanzi-ats, and build full package of TPLs and ATS.
 

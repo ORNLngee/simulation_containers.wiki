@@ -145,7 +145,9 @@ cd ~/tools/scripts/
 
 ![elm_nblab04](https://github.com/user-attachments/assets/9f3db266-c874-4aff-9167-85f71b4bdfea)
 
-You can try one of those scripts.
+You can try one of those scripts, e.g.
+
+![elm_nblab05](https://github.com/user-attachments/assets/07997f30-a581-4282-abb0-8ae60f5e4709)
 
 ## V. Post-processing of ELM outputs
 

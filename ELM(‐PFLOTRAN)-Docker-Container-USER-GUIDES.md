@@ -83,7 +83,13 @@ NOTE: a common issue when first time to open browser for this IS that it may be 
 This ELM docker container has a few built-in libs and tools. 
 For example, downloading point elm inputs packages,  running ELM via OLMT, or running ELM via bash scripts. 
  
-![ats_container02](https://github.com/user-attachments/assets/dad2279a-c345-48ba-8142-9e1892dac87e)
+![elm_nblab01a](https://github.com/user-attachments/assets/b4f66252-9507-4182-9043-e0d6b6d082d1)
+
+
+Other tools, useful to ELM setup and post-processing.
+
+![elm_nblab01b](https://github.com/user-attachments/assets/0309dffc-26bc-4dc8-a143-38a8ca84d7df)
+
 
 ### IV-a. Open 'Terminal' to enter a condo scipy python env enabled linux os. 
 

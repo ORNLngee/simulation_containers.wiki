@@ -91,7 +91,7 @@ Other tools, useful to ELM setup and post-processing.
 ![elm_nblab01b](https://github.com/user-attachments/assets/0309dffc-26bc-4dc8-a143-38a8ca84d7df)
 
 
-### IV-a. Open 'Terminal' to enter a condo scipy python env enabled linux os. 
+### IV-a. Open 'Terminal' to enter a conda scipy python env enabled linux os. 
 
 ![elm_nblab01](https://github.com/user-attachments/assets/c8839c0a-b171-475d-b39f-3eab7fa86635)
 

@@ -7,8 +7,12 @@ NOTE: it's more convenient for users to run model containers in [current Docker 
 ## I. Pull Images
 
 ### I-a. _For model applications_
+
+The following ELM-PFLOTRAN docker is pulling from repositories of NGEE-Arctic. [NGEE-Arctic GitHub
+](https://github.com/NGEE-Arctic)
+
 ```
-docker pull yuanfornl/elmpf_docker2025:latest
+docker pull yuanfornl/elmpf_docker2026:latest
 ```
 
 ### I-b. _For model developers_
